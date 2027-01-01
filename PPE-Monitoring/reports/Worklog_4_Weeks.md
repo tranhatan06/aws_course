@@ -1,0 +1,12 @@
+# NHẬT KÝ CÔNG VIỆC TỔNG HỢP 4 TUẦN (WORKLOG)
+
+**Đề tài:** Workplace Safety Monitoring: Detecting Personal Protective Equipment (PPE) (Group: AI/ML)  
+**Yêu cầu môn học:** Tối thiểu **8 giờ / sinh viên / tuần** trong 4 tuần thực hiện.
+
+| Tuần | Thời gian | Trần Nhật Tân (`24110324` — Trưởng nhóm) | Giờ | Phan Thiện Khởi (`24110260` — Thành viên) | Giờ |
+| --- | --- | --- | --- | --- | --- |
+| **Tuần 1** | 04/12 – 11/12/2026 | Phân tích yêu cầu đề tài & ràng buộc Learner Lab; thiết kế kiến trúc Serverless và schema DynamoDB `(area, event_key)`; vẽ sơ đồ kiến trúc (`PNG`/`SVG`/`Mermaid`); tổng hợp báo cáo Tuần 1 | 9.5 | Nghiên cứu dịch vụ S3, DynamoDB, SNS, `LabRole`; tạo S3 `ppe-monitoring-2026` (`zone-a/b/c`), bảng `PPEViolations`, SNS `PPE-Safety-Alerts` và xác nhận Email Subscription; thu 11 ảnh minh chứng | 9.5 |
+| **Tuần 2** | 12/12 – 18/12/2026 | Phát triển mã nguồn `PPEImageProcessor` (`lambda_function.py`, phân loại 4 trạng thái PPE, xử lý lỗi `ClientError`); thiết kế kịch bản test (`TestPPEUpload` & E2E); viết báo cáo Tuần 2 | 10.0 | Triển khai Lambda `PPEImageProcessor` (`LabRole`, Env Vars), cấu hình S3 Event Trigger, thực hiện kiểm thử `cn1.jpeg` và E2E `cn4.jpg`, xác nhận email SNS thời gian thực; thu 10 ảnh minh chứng | 10.0 |
+| **Tuần 3** | 19/12 – 25/12/2026 | Viết mã nguồn `PPEStatsAPI` (`table.query`, phân trang `LastEvaluatedKey`, validate `VALID_AREAS`); tạo `dashboard/index.html`; khởi tạo CloudFormation `template.yaml`; mở PR #1 GitHub; viết báo cáo Tuần 3 | 10.0 | Deploy & test `PPEStatsAPI` (3 test cases `zone-a`/`zone-x`/`zone-c`); dựng & deploy REST API `PPEMonitoringAPI` (`prod`); cấu hình CloudWatch Retention 7d / Alarm / Dashboard; kiểm tra S3 Block Public Access; thu 24 ảnh minh chứng | 10.0 |
+| **Tuần 4** | 26/12/2026 – 01/01/2027 | Rà soát & chuẩn hóa CloudFormation `template.yaml` (647 dòng, sửa handler inline & S3 notification); hoàn thiện `dashboard/index.html` & localhost proxy `serve.py`; đối chiếu kiểm thử toàn hệ thống; hoàn thiện Báo cáo Tuần 4 & Báo cáo tổng kết Phase 1 | 10.0 | Thực hiện kiểm thử tổng thể trên CloudShell (latency 4 vùng, `NO_PERSON_DETECTED` + cleanup, `SAFE` với `cn5.png` ở `zone-b`); validate, deploy & dọn sạch stack IaC `ppe-week4-check` (`DELETE_COMPLETE`); ghi nhận chi phí thực tế (`$0.82`); đồng bộ GitHub (`0e90e4e`) & thu minh chứng `W4-01..04` | 10.0 |
+| **Tổng cộng** | **4 tuần** | | **39.5 giờ** | | **39.5 giờ** |

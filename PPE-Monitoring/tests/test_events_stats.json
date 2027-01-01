@@ -1,0 +1,17 @@
+{
+  "TestStatsZoneA": {
+    "queryStringParameters": {
+      "area": "zone-a"
+    }
+  },
+  "TestStatsZoneX_Invalid": {
+    "queryStringParameters": {
+      "area": "zone-x"
+    }
+  },
+  "TestStatsZoneC_Empty": {
+    "queryStringParameters": {
+      "area": "zone-c"
+    }
+  }
+}
